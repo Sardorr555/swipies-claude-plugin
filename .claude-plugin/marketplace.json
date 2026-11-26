@@ -1,0 +1,15 @@
+{
+  "name": "swipies",
+  "owner": {
+    "name": "Swipies AI",
+    "email": "support@swipies.app"
+  },
+  "plugins": [
+    {
+      "name": "swipies",
+      "source": "./swipies",
+      "description": "Swipies AI knowledge bases, datasets and Telegram bots in Claude."
+    }
+  ],
+  "description": "Official Swipies AI plugin for Claude"
+}

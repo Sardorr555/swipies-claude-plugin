@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "swipies": {
+      "type": "http",
+      "url": "https://api.swipies.app/api/v1/agent-access/mcp"
+    }
+  }
+}

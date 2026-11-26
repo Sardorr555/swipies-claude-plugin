@@ -1,0 +1,20 @@
+{
+  "name": "swipies",
+  "version": "1.0.0",
+  "description": "Swipies AI: search knowledge bases, manage datasets and documents, and control Telegram bots and assistants.",
+  "author": {
+    "name": "Swipies AI",
+    "email": "support@swipies.app",
+    "url": "https://swipies.app"
+  },
+  "homepage": "https://swipies.app",
+  "license": "Proprietary",
+  "keywords": [
+    "knowledge-base",
+    "rag",
+    "telegram",
+    "chatbots",
+    "documents"
+  ],
+  "privacyPolicyUrl": "https://swipies.app/privacy.html"
+}
