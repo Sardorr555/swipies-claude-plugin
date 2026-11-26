@@ -16,5 +16,10 @@
     "chatbots",
     "documents"
   ],
-  "privacyPolicyUrl": "https://swipies.app/privacy.html"
+  "privacyPolicyUrl": "https://swipies.app/privacy.html",
+  "displayName": "Swipies AI",
+  "repository": "https://github.com/Sardorr555/swipies-claude-plugin",
+  "documentationUrl": "https://help.swipies.app/docs/dev/",
+  "supportUrl": "mailto:support@swipies.app",
+  "termsOfServiceUrl": "https://swipies.app/terms.html"
 }

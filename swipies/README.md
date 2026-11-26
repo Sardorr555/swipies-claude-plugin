@@ -9,4 +9,8 @@ Connects Claude to [Swipies AI](https://swipies.app): knowledge-base search, dat
 ```
 On first use Claude asks you to sign in to Swipies.
 
-Support: support@swipies.app · Privacy: https://swipies.app/privacy.html · Terms: https://swipies.app/terms.html
+Support: support@swipies.app
+
+Privacy policy: https://swipies.app/privacy.html
+
+Terms of service: https://swipies.app/terms.html
