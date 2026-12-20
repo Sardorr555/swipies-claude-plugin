@@ -1,7 +1,7 @@
 {
   "name": "swipies",
-  "version": "1.0.0",
-  "description": "Swipies AI: search knowledge bases, manage datasets and documents, and control Telegram bots and assistants.",
+  "version": "1.0.1",
+  "description": "Swipies AI: search, create, change and permanently delete your knowledge bases, documents and chat assistants.",
   "author": {
     "name": "Swipies AI",
     "email": "support@swipies.app",
