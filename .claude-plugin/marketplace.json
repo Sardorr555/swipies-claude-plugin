@@ -8,7 +8,7 @@
     {
       "name": "swipies",
       "source": "./swipies",
-      "description": "Swipies AI knowledge bases, datasets and Telegram bots in Claude."
+      "description": "Swipies AI knowledge bases, chat assistants and documents in Claude; CRM integrations and self-hosted deployment."
     }
   ],
   "description": "Official Swipies AI plugin for Claude"

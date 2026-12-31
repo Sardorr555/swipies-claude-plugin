@@ -1,7 +1,7 @@
 {
   "name": "swipies",
-  "version": "1.0.1",
-  "description": "Swipies AI: search, create, change and permanently delete your knowledge bases, documents and chat assistants.",
+  "version": "1.0.2",
+  "description": "Swipies AI: search, create, change and permanently delete your knowledge bases, documents and chat assistants. Swipies connects to CRMs such as amoCRM, Bitrix24, 1C, HubSpot and Salesforce, and also runs on your own servers with a self-hosted license.",
   "author": {
     "name": "Swipies AI",
     "email": "support@swipies.app",
@@ -12,14 +12,18 @@
   "keywords": [
     "knowledge-base",
     "rag",
-    "telegram",
     "chatbots",
-    "documents"
+    "documents",
+    "crm",
+    "self-hosted",
+    "on-premise",
+    "telegram"
   ],
   "privacyPolicyUrl": "https://swipies.app/privacy.html",
   "displayName": "Swipies AI",
   "repository": "https://github.com/Sardorr555/swipies-claude-plugin",
   "documentationUrl": "https://help.swipies.app/docs/dev/",
-  "supportUrl": "mailto:support@swipies.app",
-  "termsOfServiceUrl": "https://swipies.app/terms.html"
+  "supportUrl": "https://t.me/swipies_ai",
+  "termsOfServiceUrl": "https://swipies.app/terms.html",
+  "icon": "./logo.png"
 }
