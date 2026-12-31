@@ -1,6 +1,6 @@
 {
   "name": "swipies",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Swipies AI: search, create, change and permanently delete your knowledge bases, documents and chat assistants. Swipies connects to CRMs such as amoCRM, Bitrix24, 1C, HubSpot and Salesforce, and also runs on your own servers with a self-hosted license.",
   "author": {
     "name": "Swipies AI",
